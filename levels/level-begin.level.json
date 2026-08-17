@@ -1,0 +1,226 @@
+{
+    "map": [
+        {
+            "behaviour": "static",
+            "entity_id": "31b53293-aff2-46f8-b7f2-4c93997b08fa",
+            "kind": "many",
+            "layer_id": "default",
+            "positions": [
+                7.5,
+                2.5,
+                0
+            ]
+        },
+        {
+            "behaviour": "static",
+            "entity_id": "3ea90412-6e44-4fac-8f84-d876c4c65aff",
+            "kind": "many",
+            "layer_id": "default",
+            "positions": [
+                5.5,
+                1.5,
+                0
+            ]
+        },
+        {
+            "behaviour": "static",
+            "entity_id": "53d913c1-14e9-4e31-badb-5eb55043d9b2",
+            "kind": "many",
+            "layer_id": "default",
+            "positions": [
+                0.5,
+                32.5,
+                3
+            ]
+        },
+        {
+            "behaviour": "static",
+            "entity_id": "a9474283-8f2d-4d1f-bb8c-a40e2b315685",
+            "kind": "many",
+            "layer_id": "default",
+            "positions": [
+                0.5,
+                17.5,
+                3
+            ]
+        },
+        {
+            "behaviour": "enemy",
+            "entity_id": "6ce38eea-f3de-4887-b666-6c2a48a0597a",
+            "kind": "many",
+            "layer_id": "default",
+            "positions": [
+                0.5,
+                30.5,
+                3,
+                1.5,
+                30.5,
+                3,
+                2.5,
+                30.5,
+                3,
+                3.5,
+                30.5,
+                3,
+                -0.5,
+                30.5,
+                3,
+                -1.5,
+                30.5,
+                3,
+                -2.5,
+                30.5,
+                3,
+                -3.5,
+                30.5,
+                3,
+                -3.5,
+                29.5,
+                3,
+                -2.5,
+                29.5,
+                3,
+                -1.5,
+                29.5,
+                3,
+                -0.5,
+                29.5,
+                3,
+                0.5,
+                29.5,
+                3,
+                1.5,
+                29.5,
+                3,
+                2.5,
+                29.5,
+                3,
+                3.5,
+                29.5,
+                3,
+                3.5,
+                28.5,
+                3,
+                2.5,
+                28.5,
+                3,
+                1.5,
+                28.5,
+                3,
+                0.5,
+                28.5,
+                3,
+                -0.5,
+                28.5,
+                3,
+                -1.5,
+                28.5,
+                3,
+                -2.5,
+                28.5,
+                3,
+                -3.5,
+                28.5,
+                3,
+                -3.5,
+                27.5,
+                3,
+                -2.5,
+                27.5,
+                3,
+                -1.5,
+                27.5,
+                3,
+                -0.5,
+                27.5,
+                3,
+                0.5,
+                27.5,
+                3,
+                1.5,
+                27.5,
+                3,
+                2.5,
+                27.5,
+                3,
+                3.5,
+                27.5,
+                3,
+                3.5,
+                26.5,
+                3,
+                2.5,
+                26.5,
+                3,
+                1.5,
+                26.5,
+                3,
+                0.5,
+                26.5,
+                3,
+                -0.5,
+                26.5,
+                3,
+                -1.5,
+                26.5,
+                3,
+                -2.5,
+                26.5,
+                3,
+                -3.5,
+                26.5,
+                3
+            ]
+        },
+        {
+            "behaviour": "player",
+            "entity_id": "e682404b-a7b6-47cd-89ea-2f3c37903da9",
+            "kind": "many",
+            "layer_id": "default",
+            "positions": [
+                -0.5,
+                -1.5,
+                3
+            ]
+        },
+        {
+            "behaviour": "static",
+            "entity_id": "badd32bb-fab6-4683-b17b-18900a59f609",
+            "kind": "many",
+            "layer_id": "default",
+            "positions": [
+                0.5,
+                0.5,
+                -1
+            ]
+        },
+        {
+            "behaviour": "light",
+            "entity_id": "628a04f5-7007-4d5c-a91a-14fddbc5a9bf",
+            "kind": "void"
+        }
+    ],
+    "meta": {
+        "boundaries": {
+            "max": [
+                10,
+                50,
+                50
+            ],
+            "min": [
+                -10,
+                -50,
+                -50
+            ]
+        },
+        "camera": {
+            "position": [
+                0,
+                0,
+                19
+            ]
+        },
+        "layers": [
+        ]
+    }
+}

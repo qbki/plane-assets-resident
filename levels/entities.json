@@ -1,0 +1,144 @@
+{
+    "entities": {
+        "31b53293-aff2-46f8-b7f2-4c93997b08fa": {
+            "color": [
+                0,
+                0,
+                0
+            ],
+            "width": 20,
+            "height": 1,
+            "id": "31b53293-aff2-46f8-b7f2-4c93997b08fa",
+            "kind": "text",
+            "name": "l1 hi",
+            "size": 64,
+            "text_id": "l1_welcome_massage"
+        },
+        "3928fdb6-8ff9-4860-b45b-7549d5a28b7b": {
+            "bullet_model_id": "92a9997d-adf8-47c5-a542-968c72255a67",
+            "bullet_speed": 20,
+            "fire_rate": 50,
+            "kind": "weapon",
+            "lifetime": 1,
+            "name": "romb-gun",
+            "shot_sound_path": "sound/effects/gun_shot.wav",
+            "spread": 0.1
+        },
+        "3ea90412-6e44-4fac-8f84-d876c4c65aff": {
+            "color": [
+                0,
+                0,
+                0
+            ],
+            "width": 20,
+            "height": 1,
+            "id": "3ea90412-6e44-4fac-8f84-d876c4c65aff",
+            "kind": "text",
+            "name": "l1 could you move up?",
+            "size": 64,
+            "text_id": "l1_move_request"
+        },
+        "53d913c1-14e9-4e31-badb-5eb55043d9b2": {
+            "color": [
+                0.8078431487083435,
+                0.24313725531101227,
+                0.24313725531101227
+            ],
+            "width": 20,
+            "height": 1,
+            "id": "53d913c1-14e9-4e31-badb-5eb55043d9b2",
+            "kind": "text",
+            "name": "l1 destroy it!",
+            "size": 64,
+            "text_id": "l1_destroy_request"
+        },
+        "628a04f5-7007-4d5c-a91a-14fddbc5a9bf": {
+            "color": [
+                1,
+                1,
+                1
+            ],
+            "direction": [
+                -1,
+                -1,
+                -1
+            ],
+            "kind": "directional_light",
+            "name": "sun"
+        },
+        "6ce38eea-f3de-4887-b666-6c2a48a0597a": {
+            "debris_id": "eb28156f-7689-4226-84b4-ed59f71d1130",
+            "hit_particles_id": "ed688397-bf12-472c-9833-8745a610fb12",
+            "kind": "actor",
+            "lives": 20,
+            "model_id": "eb28156f-7689-4226-84b4-ed59f71d1130",
+            "name": "enemy",
+            "rotation_speed": 12.2,
+            "speed": {
+                "acceleration": 10,
+                "damping": 0.1
+            },
+            "weapon_id": "3928fdb6-8ff9-4860-b45b-7549d5a28b7b"
+        },
+        "92a9997d-adf8-47c5-a542-968c72255a67": {
+            "is_opaque": true,
+            "kind": "model",
+            "name": "bullet-romb",
+            "path": "models/bullet-romb.glb"
+        },
+        "a9474283-8f2d-4d1f-bb8c-a40e2b315685": {
+            "color": [
+                0,
+                0,
+                0
+            ],
+            "width": 20,
+            "height": 1,
+            "id": "a9474283-8f2d-4d1f-bb8c-a40e2b315685",
+            "kind": "text",
+            "name": "L1 You are perfect!",
+            "size": 64,
+            "text_id": "l1_you_are_perfect"
+        },
+        "badd32bb-fab6-4683-b17b-18900a59f609": {
+            "is_opaque": true,
+            "kind": "model",
+            "name": "background",
+            "path": "models/background.glb"
+        },
+        "d85d885d-f490-4c8e-af68-dca9adc479bb": {
+            "is_opaque": true,
+            "kind": "model",
+            "name": "drone",
+            "path": "models/drone.glb"
+        },
+        "e682404b-a7b6-47cd-89ea-2f3c37903da9": {
+            "debris_id": "92a9997d-adf8-47c5-a542-968c72255a67",
+            "hit_particles_id": "ed688397-bf12-472c-9833-8745a610fb12",
+            "kind": "actor",
+            "lives": 10000,
+            "model_id": "d85d885d-f490-4c8e-af68-dca9adc479bb",
+            "name": "player",
+            "rotation_speed": 0,
+            "speed": {
+                "acceleration": 40,
+                "damping": 0.1
+            },
+            "weapon_id": "3928fdb6-8ff9-4860-b45b-7549d5a28b7b"
+        },
+        "eb28156f-7689-4226-84b4-ed59f71d1130": {
+            "is_opaque": true,
+            "kind": "model",
+            "name": "drone-spherical",
+            "path": "models/drone-spherical.glb"
+        },
+        "ed688397-bf12-472c-9833-8745a610fb12": {
+            "kind": "particles",
+            "lifetime": 0.2,
+            "model_id": "92a9997d-adf8-47c5-a542-968c72255a67",
+            "name": "hit-particles",
+            "quantity": 30,
+            "speed": 10
+        }
+    }
+}
